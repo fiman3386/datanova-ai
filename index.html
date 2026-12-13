@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova AI | Smart Solutions, Made Simple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">✦ NOVA <span>AI</span></div>
+    <p class="nav-heading">WORKSPACE</p>
+    <button class="nav active" data-page="dashboard">▦ Dashboard</button>
+    <button class="nav" data-page="chat">✧ AI Chat Assistant</button>
+    <button class="nav" data-page="math">∑ Math Solver</button>
+    <button class="nav" data-page="summary">≡ Text Summarizer</button>
+    <button class="nav" data-page="mcq">☷ MCQ Generator</button>
+    <button class="nav" data-page="notes">▤ Study Notes</button>
+    <div class="sidebar-bottom">
+      <div class="tip">✦ <b>Study smarter</b><p>Small steps today lead to big achievements tomorrow.</p></div>
+      <small>Student Workspace · Free Demo</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuButton" class="menu">☰</button>
+      <span>Workspace / <b id="pageName">Dashboard</b></span>
+      <span class="online">● Interactive demo</span>
+    </header>
+
+    <section class="page active" id="dashboard">
+      <p class="eyebrow">YOUR LEARNING COMPANION</p>
+      <h1>Welcome to <span>Nova AI</span> ✦</h1>
+      <p class="muted">What would you like to learn today?</p>
+
+      <div class="hero">
+        <div>
+          <p class="eyebrow">SMART SOLUTIONS, MADE SIMPLE</p>
+          <h2>Make every study<br>session count.</h2>
+          <p>Your personal space for clearer answers, smarter notes, and confident learning.</p>
+          <button class="primary" data-open="chat">Start learning →</button>
+        </div>
+        <div class="hero-symbol">✦</div>
+      </div>
+
+      <h2 class="section-title">Your study tools</h2>
+      <p class="muted">Choose a tool and get started.</p>
+
+      <div class="cards">
+        <button class="card" data-open="chat">
+          <span class="card-icon purple">✧</span>
+          <h3>AI Chat Assistant</h3>
+          <p>Ask academic questions and explore concepts in simple language.</p>
+          <b>Open assistant →</b>
+        </button>
+        <button class="card" data-open="math">
+          <span class="card-icon blue">∑</span>
+          <h3>Math Solver</h3>
+          <p>Calculate mathematical expressions and view the result.</p>
+          <b>Solve a problem →</b>
+        </button>
+        <button class="card" data-open="summary">
+          <span class="card-icon pink">≡</span>
+          <h3>Text Summarizer</h3>
+          <p>Turn lengthy passages into shorter revision summaries.</p>
+          <b>Summarize text →</b>
+        </button>
+        <button class="card" data-open="mcq">
+          <span class="card-icon orange">☷</span>
+          <h3>MCQ Generator</h3>
+          <p>Create practice questions from your study material.</p>
+          <b>Create MCQs →</b>
+        </button>
+        <button class="card" data-open="notes">
+          <span class="card-icon green">▤</span>
+          <h3>Study Notes</h3>
+          <p>Organize your topics into useful revision points.</p>
+          <b>Make notes →</b>
+        </button>
+      </div>
+    </section>
+
+    <section class="page" id="chat">
+      <p class="eyebrow">YOUR LEARNING PARTNER</p>
+      <h1>AI Chat Assistant</h1>
+      <p class="muted">Ask a question and get a simple study explanation.</p>
+      <div class="panel">
+        <div class="chat-header">✦ <b>Nova Assistant</b><span>JavaScript demo</span></div>
+        <div id="messages" class="messages">
+          <div class="bot-message"><b>Hello! I'm Nova.</b><br>Ask me an academic question. I have a few built-in study explanations.</div>
+        </div>
+        <div class="suggestions">
+          <button class="suggestion">What is photosynthesis?</button>
+          <button class="suggestion">Explain machine learning</button>
+          <button class="suggestion">What is a prime number?</button>
+        </div>
+        <form id="chatForm" class="chat-form">
+          <input id="chatInput" placeholder="Ask Nova a question..." required>
+          <button class="primary" type="submit">↑</button>
+        </form>
+        <p class="fine-print">This is a rule-based demo, not a live AI model.</p>
+        <button id="clearChat" class="plain-button">Clear chat</button>
+      </div>
+    </section>
+
+    <section class="page" id="math">
+      <p class="eyebrow">STEP-BY-STEP PRACTICE</p>
+      <h1>Math Solver</h1>
+      <p class="muted">Enter an arithmetic expression to calculate its result.</p>
+      <div class="panel narrow">
+        <label for="mathInput">Mathematical expression</label>
+        <input id="mathInput" placeholder="Example: (25 + 15) * 2 / 4">
+        <p class="fine-print">Use +, -, *, /, ^ and parentheses.</p>
+        <button class="primary" id="solveButton">Solve expression →</button>
+        <div class="result" id="mathResult"></div>
+      </div>
+    </section>
+
+    <section class="page" id="summary">
+      <p class="eyebrow">MAKE IT CLEAR</p>
+      <h1>Text Summarizer</h1>
+      <p class="muted">Paste a passage and create a shorter version.</p>
+      <div class="panel">
+        <label for="summaryInput">Your text</label>
+        <textarea id="summaryInput" rows="9" placeholder="Paste your textbook passage here..."></textarea>
+        <p class="fine-print" id="wordCount">0 words</p>
+        <button class="primary" id="summaryButton">Summarize text →</button>
+        <div class="result" id="summaryResult"></div>
+      </div>
+    </section>
+
+    <section class="page" id="mcq">
+      <p class="eyebrow">PRACTICE AND PREPARE</p>
+      <h1>MCQ Generator</h1>
+      <p class="muted">Create practice questions from your study material.</p>
+      <div class="panel">
+        <label for="mcqInput">Study material</label>
+        <textarea id="mcqInput" rows="7" placeholder="Paste at least two factual sentences here..."></textarea>
+        <button class="primary" id="mcqButton">Generate MCQs →</button>
+        <div class="result" id="mcqResult"></div>
+      </div>
+    </section>
+
+    <section class="page" id="notes">
+      <p class="eyebrow">ORGANIZE YOUR LEARNING</p>
+      <h1>Study Notes Generator</h1>
+      <p class="muted">Turn a topic or passage into revision notes.</p>
+      <div class="panel">
+        <label for="notesInput">Topic or study material</label>
+        <textarea id="notesInput" rows="7" placeholder="Enter a topic or paste your study material..."></textarea>
+        <button class="primary" id="notesButton">Generate notes →</button>
+        <div class="result" id="notesResult"></div>
+      </div>
+    </section>
+
+    <footer>© <span id="year"></span> Nova AI · Smart Solutions, Made Simple.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
